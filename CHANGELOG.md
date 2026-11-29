@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.8](https://github.com/mathematic-inc/claude-tools-mcp/compare/v0.2.7...v0.2.8) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** Match go.mod go directive to pinned Go 1.27.4 ([#56](https://github.com/mathematic-inc/claude-tools-mcp/issues/56)) ([b4be75e](https://github.com/mathematic-inc/claude-tools-mcp/commit/b4be75e77268bd654267a0247d08449892fdcfb1))
+
 ## [0.2.7](https://github.com/mathematic-inc/claude-tools-mcp/compare/v0.2.6...v0.2.7) (2026-11-07)
 
 
